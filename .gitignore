@@ -1,0 +1,27 @@
+# Environment files; keep safe templates
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies and generated output
+**/node_modules/
+**/vendor/
+**/dist/
+**/dist-ssr/
+**/build/
+**/.next/
+**/coverage/
+**/.phpunit.cache/
+**/.phpunit.result.cache
+
+# Local databases, logs, backups, and credentials
+backend/database/*.sqlite*
+*.log
+*.dump
+*.sql.gz
+*.bak
+*.pem
+*.key
+*.p12
+*.pfx
+**/auth.json
